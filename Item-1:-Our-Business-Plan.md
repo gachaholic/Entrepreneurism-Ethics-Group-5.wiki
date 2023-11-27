@@ -39,13 +39,13 @@ To increase market penetration and user engagement, NestAI offers various promot
 ![MemberBrendan](https://i.imgur.com/RcQsDs3.jpg)
 Brendan Chau is a student currently striving for a bachelor’s Computer Science degree at California State University, East Bay. Brendan’s leadership and innovativeness would ultimately result in the founding of Nestify, which is a home improvement AI system. As one of the founding members and director of Nestify, he and his team always strive to push the boundaries of home automation and energy efficiency. This home technology is designed to create smarter and more energy-efficient homes, based on energy usage and learning algorithms. Brendan’s journey through the home technology industry and AI brought him to create a more efficient combination of the two. With the involvement of his team, HOMESENSE is deemed to help reduce costs for homeowners and save energy for a better, eco-friendly home.
 
-![https://imgur.com/JEpIvH3](memberSukan)
+![memberSukan][https://imgur.com/JEpIvH3]
 Sukan Aziz is a student at California State University East Bay, majoring in Computer Science. He is a hardworking and passionate worker. He uses quantitative reasoning and communicates very well. He has exceptional C++ and Python skills. Sukan is eager to help anyone achieve their goals.
 
 ![MemberJackeline](https://i.imgur.com/rwHwEen.jpg)
 Jackeline Lemus is currently pursuing her bachelor's degree in Computer Science at California State University East Bay in Hayward. As she advances in her academic journey, her keen interest in technology finds practical application at a home tech startup focused on energy conservation. Through her involvement, Jackeline assists in developing intelligent systems that optimize household electricity usage, turning off and on devices during the most energy-efficient times. This not only translates to reduced carbon footprints but also substantial financial savings for homeowners. Jackeline's dedication to combining her educational pursuits with real-world solutions exemplifies her vision of a tech-driven, sustainable future.
 
-[MemberAnishka](https://i.imgur.com/zSPqYw0.png)
+![MemberAnishka](https://i.imgur.com/zSPqYw0.png)
 Anishka Khobragade, a dedicated student at California State University, East Bay in California, U.S. is passionate about pursuing a degree in computer science. With an innate tech-driven mindset, Anishka has shown a keen interest in the innovative application of artificial intelligence (AI) technology. Notably, she played a pivotal role in contributing to the inception of a promising startup company called Nestify. Nestify, founded by a team of visionary individuals, is revolutionizing the way homes operate efficiently through the power of AI. They envision a future where technology simplifies our lives and makes our homes smarter and more eco-friendly, and she is actively working towards this goal with the Nestify team.
 
 ## Strategy 
