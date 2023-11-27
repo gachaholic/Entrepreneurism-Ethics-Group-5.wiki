@@ -1,5 +1,5 @@
 # NestAI
-## Your home now smarter
+## Your Home Now Smarter
 ![NestAI Banner](https://i.imgur.com/j53AtQn.png)
 
 ## Our Goals
