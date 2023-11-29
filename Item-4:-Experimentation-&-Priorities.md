@@ -4,7 +4,7 @@ Our company is going to hold a few experiments to test out our ideas using the O
 
 **Experiment 1:** To validate our goal of achieving 300 active installations in 3-5 years, we will create a prototype that will be presented to targeted demographics through surveys and online platforms to gather feedback on its appeal and functionality, informing and helping us on product development. 
 
-**Experiment 2:** For Facebook, we will launch an interactive content campaign with a visually appealing protype prototype that will help us achieve that aim of 50k likes. Customers will engage through polls, contests, and discussions that will provide real-time feedback. This will allow us to adjust our social media strategy based on audience preferences. 
+**Experiment 2:** For Facebook, we will launch an interactive content campaign with a visually appealing prototype that will help us achieve that aim of 50k likes. Customers will engage through polls, contests, and discussions that will provide real-time feedback. This will allow us to adjust our social media strategy based on audience preferences. 
 
 **Experiment 3:** For Instagram’s 100k followers goal, visually appealing content showcasing home solutions will be created using graphic design tools. Interactive elements like polls and Q&A sessions will be used to engage followers. Content will be adjusted iteratively based on customer feedback. 
 
