@@ -2,7 +2,7 @@
 ***
 Our company is going to hold a few experiments to test out our ideas using the Objective and Key Results (OKRS) we have set for over the course of a 3 to 5-year margin. 
 
-**Experiment 1:** To validate our goal of achieving 300 active installations in 3-5 years, we will create a prototype that will be presented to targeted demographics through surveys and online platforms to gather feedback on its appeal and functionality, informing and helping us on product development. 
+**Experiment 1:** To validate our goal of achieving 300 active installations in 3-5 years, we will create a prototype that will be presented to targeted demographics through surveys and online platforms to gather feedback on its appeal and functionality, informing and helping us on product development. This prototype will be a working prototype, built using functional components and 3D-printing.
 
 **Experiment 2:** For Facebook, we will launch an interactive content campaign with a visually appealing prototype that will help us achieve that aim of 50k likes. Customers will engage through polls, contests, and discussions that will provide real-time feedback. This will allow us to adjust our social media strategy based on audience preferences. 
 
