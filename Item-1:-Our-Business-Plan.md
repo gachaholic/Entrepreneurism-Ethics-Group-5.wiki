@@ -1,8 +1,8 @@
-# NestAI
+# Company Name: NestAI
 ## Your Home Now Smarter
 ![NestAI Banner](https://i.imgur.com/j53AtQn.png)
 
-## Our Goals
+## Long-Term Vision Statement
 ***
 At NestAI, our primary goals are to empower homeowners to minimize energy wastage and maximize savings through the adept use of AI technology. The inspiration for NestAI came from observing a tangible need in our everyday lives. As electricity bills soared, many homeowners we interacted with voiced their frustrations over the inexplicable costs, especially when they were away from home. This gap, coupled with the understanding that many homeowners often pay for energy they don't utilize, spurred the conception of NestAI. At our core, we believe in fostering a sustainable future without compromising the comforts of today. The mission of NestAI  revolves around leveraging cutting-edge AI to produce actionable insights for homeowners, thus aligning financial savings with environmental conservation. As we journey forward, a few pivotal questions that steer our strategic and operational choices include: "How can NestAI make a tangible impact on both the individual's pocket and the planet?" and "In what ways can we continuously innovate to keep our users passionately engaged with energy conservation?" These touchstone queries serve not only as our compass in the vast sea of technology startups but also underline our commitment to a greener tomorrow.
 
